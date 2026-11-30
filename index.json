@@ -5863,5 +5863,81 @@
       "start_date": "2026-11-23T16:00:00.000Z",
       "end_date": "2026-11-26T16:00:00.000Z"
     }
+  },
+  {
+    "path": "2026/2026-11-30-Atlas-edit-weekly-cycle-proposal.md",
+    "metadata": {
+      "title": "Atlas Edit Weekly Cycle Proposal - November 30, 2026",
+      "summary": "This Atlas edit proposal 1) raises the Galaxy Warehouse maximum exposure to 1,000,000,000 USD, 2) corrects the Kicker Module transfer condition, 3) updates the Diamond PAU Factory and Swap Asset Facet addresses to their latest deployments, 4) records the Controller pairing of the PAS Operators and the Spark Diamond PAU Configurator setup, 5) sets the cBEAM rate limit bounds for the Spark Diamond PAU on Ethereum Mainnet, 6) records the Test NFAT Facility Freezer Multisig as the freezer on the Test NFAT Facility Contract, 7) records the Allocators of the X Layer Spark-curated Morpho USDC Vault, 8) applies the Diamond PAU documents to all Agents, 9) reserves Reward Code ranges for Pattern, Obex and Launch Agent 7, 10) records the November 2026 Skybase Foundation grant transfer, 11) makes housekeeping updates.",
+      "discussion_link": "https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-11-30/28530",
+      "parameters": {
+        "input_format": {
+          "type": "single-choice",
+          "abstain": [
+            0
+          ],
+          "options": []
+        },
+        "victory_conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "plurality"
+              },
+              {
+                "type": "comparison",
+                "comparator": ">=",
+                "value": 480000000
+              }
+            ]
+          },
+          {
+            "type": "default",
+            "value": 2
+          }
+        ],
+        "result_display": "single-vote-breakdown"
+      },
+      "version": "v2.0.0",
+      "options": {
+        "0": "Abstain",
+        "1": "Yes",
+        "2": "No"
+      },
+      "start_date": "2026-11-30T16:00:00.000Z",
+      "end_date": "2026-12-03T16:00:00.000Z"
+    }
+  },
+  {
+    "path": "2026/2026-11-30-WBTC-vault-liquidation-kick-incentive-changes.md",
+    "metadata": {
+      "title": "Decrease WBTC Vault Liquidation Kick Incentives - November 30, 2026",
+      "summary": "Signal your support or opposition to reducing liquidation kick incentives for WBTC-A, WBTC-B, and WBTC-C.",
+      "discussion_link": "https://forum.skyeco.com/t/december-3-2026-wbtc-a-wbtc-b-wbtc-c-kick-incentive-changes/28503",
+      "parameters": {
+        "input_format": {
+          "type": "single-choice",
+          "abstain": [
+            0
+          ],
+          "options": []
+        },
+        "victory_conditions": [
+          {
+            "type": "plurality"
+          }
+        ],
+        "result_display": "single-vote-breakdown"
+      },
+      "version": "v2.0.0",
+      "options": {
+        "0": "Abstain",
+        "1": "Yes",
+        "2": "No"
+      },
+      "start_date": "2026-11-30T16:00:00.000Z",
+      "end_date": "2026-12-03T16:00:00.000Z"
+    }
   }
 ]
