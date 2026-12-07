@@ -155,5 +155,6 @@
   "1659": ["high-impact", "risk-parameter", "spark", "osero", "weekly", "surplus", "technical", "misc-governance", "endgame"],
   "1660": ["high-impact", "risk-parameter", "spark", "grove", "weekly", "surplus", "technical", "real-world-assets", "misc-governance", "misc-funding", "endgame"],
   "1661": ["medium-impact", "risk-parameter", "collateral-offboard", "auctions"],
-  "1662": ["medium-impact", "grove", "misc-governance", "misc-funding"]
+  "1662": ["medium-impact", "grove", "misc-governance", "misc-funding"],
+  "1663": ["medium-impact", "risk-parameter", "spark", "grove", "obex", "skybase", "pattern", "osero", "weekly", "misc-governance", "misc-funding", "endgame"]
 }
