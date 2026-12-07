@@ -5984,5 +5984,50 @@
       "start_date": "2026-12-01T17:45:00.000Z",
       "end_date": "2026-12-03T16:00:00.000Z"
     }
+  },
+  {
+    "path": "2026/2026-12-07-Atlas-edit-weekly-cycle-proposal.md",
+    "metadata": {
+      "title": "Atlas Edit Weekly Cycle Proposal - December 7, 2026",
+      "summary": "This Atlas edit proposal 1) adds the CRR Phase-In Plan and the CORE CRR, 2) establishes SKY holdings, voting and disclosure requirements for the Sky Frontier Foundation and Fortification Foundation, 3) adds Prime Agent SubProxy balance requirements and Allocation Instance fund usage restrictions, 4) authorizes the January 2027 Spark Foundation grants, 5) authorizes the December 2026 Grove Foundation grant, 6) clarifies the genesis token supply of SPK and GROVE, 7) sets the Osero SparkLend USDS deposit Rate Limit to 0, 8) archives five Skybase Invocations as failed, 9) adds Rate Limit IDs for Obex and Pattern and groups Osero Rate Limits by blockchain, 10) makes housekeeping updates.",
+      "discussion_link": "https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-07/28578",
+      "parameters": {
+        "input_format": {
+          "type": "single-choice",
+          "abstain": [
+            0
+          ],
+          "options": []
+        },
+        "victory_conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "plurality"
+              },
+              {
+                "type": "comparison",
+                "comparator": ">=",
+                "value": 480000000
+              }
+            ]
+          },
+          {
+            "type": "default",
+            "value": 2
+          }
+        ],
+        "result_display": "single-vote-breakdown"
+      },
+      "version": "v2.0.0",
+      "options": {
+        "0": "Abstain",
+        "1": "Yes",
+        "2": "No"
+      },
+      "start_date": "2026-12-07T16:00:00.000Z",
+      "end_date": "2026-12-10T16:00:00.000Z"
+    }
   }
 ]
