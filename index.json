@@ -6029,5 +6029,81 @@
       "start_date": "2026-12-07T16:00:00.000Z",
       "end_date": "2026-12-10T16:00:00.000Z"
     }
+  },
+  {
+    "path": "2026/2026-12-14-Atlas-edit-weekly-cycle-proposal.md",
+    "metadata": {
+      "title": "Atlas Edit Weekly Cycle Proposal - December 14, 2026",
+      "summary": "This Atlas edit proposal 1) authorizes returning the SubProxy funds of Keel, Core Council Executor Agent 1, Amatsu and Ozone to the Surplus Buffer, 2) adds penalties for unauthorized allocations by Prime Agents, 3) treats incentives earned on Prime Agent allocations as yield, 4) removes the Synome Documents Article and the delegated authority update process, 5) exempts Morpho vaults not funded by Sky capital from the Morpho Vault Curation Framework, 6) moves the deadline for existing contracts to meet the Standards For Audits Not Commissioned By Sky to March 1, 2027, 7) adds Nethermind Security, Unvariant and Three Sigma to the Recognized Audit Firms, 8) records the boosted Distribution Reward rate window, 9) adds Skybase reward codes 1997 to 1999 as Active Instances, 10) records the Owner, Curator and Sentinels of the Robinhood Chain Grove x Steakhouse USDG Morpho Vault V2, 11) makes housekeeping updates.",
+      "discussion_link": "https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-14/28602",
+      "parameters": {
+        "input_format": {
+          "type": "single-choice",
+          "abstain": [
+            0
+          ],
+          "options": []
+        },
+        "victory_conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "plurality"
+              },
+              {
+                "type": "comparison",
+                "comparator": ">=",
+                "value": 480000000
+              }
+            ]
+          },
+          {
+            "type": "default",
+            "value": 2
+          }
+        ],
+        "result_display": "single-vote-breakdown"
+      },
+      "version": "v2.0.0",
+      "options": {
+        "0": "Abstain",
+        "1": "Yes",
+        "2": "No"
+      },
+      "start_date": "2026-12-14T16:00:00.000Z",
+      "end_date": "2026-12-17T16:00:00.000Z"
+    }
+  },
+  {
+    "path": "2026/2026-12-14-update-stusds-beam-parameters.md",
+    "metadata": {
+      "title": "Update stUSDS-BEAM Parameters - December 14, 2026",
+      "summary": "Signal your support or opposition to the listed stUSDS-BEAM parameter updates.",
+      "discussion_link": "https://forum.skyeco.com/t/stusds-beam-rate-setter-configuration/27161/101",
+      "parameters": {
+        "input_format": {
+          "type": "single-choice",
+          "abstain": [
+            0
+          ],
+          "options": []
+        },
+        "victory_conditions": [
+          {
+            "type": "plurality"
+          }
+        ],
+        "result_display": "single-vote-breakdown"
+      },
+      "version": "v2.0.0",
+      "options": {
+        "0": "Abstain",
+        "1": "Yes",
+        "2": "No"
+      },
+      "start_date": "2026-12-14T16:00:00.000Z",
+      "end_date": "2026-12-17T16:00:00.000Z"
+    }
   }
 ]
