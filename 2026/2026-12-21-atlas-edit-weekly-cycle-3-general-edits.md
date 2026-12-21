@@ -27,7 +27,7 @@ end_date: 2026-12-24T16:00:00
 
 # Atlas Edit Weekly Cycle Proposal - December 21, 2026 (3 of 3): General Edits
 
-The Core Facilitators have placed an [Atlas Edit Weekly Cycle Proposal](https://sky-atlas.io/#14e99d92-71fc-44d9-9dbf-933bce2e1b32) into the [voting system](https://vote.sky.money/polling) on behalf of Ranked Delegate [DELEGATE_NAME](DELEGATE_FORUM_URL). This Governance Poll will be active for three days beginning on Monday, December 21 at 16:00 UTC.
+The Core Facilitators have placed an [Atlas Edit Weekly Cycle Proposal](https://sky-atlas.io/#14e99d92-71fc-44d9-9dbf-933bce2e1b32) into the [voting system](https://vote.sky.money/polling) on behalf of Ranked Delegate [on behalf of Ranked Delegate cloaky](https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-21/28622/3). This Governance Poll will be active for three days beginning on Monday, December 21 at 16:00 UTC.
 
 This week's Atlas edit has been divided into three separate proposals to allow each to be voted on independently. This is **proposal 3 of 3: General Edits**.
 
