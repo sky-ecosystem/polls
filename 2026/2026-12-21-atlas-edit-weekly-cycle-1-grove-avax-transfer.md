@@ -1,5 +1,5 @@
 ---
-title: "Atlas Edit Weekly Cycle Proposal - December 21, 2026 (1 of 3) - Grove AVAX Transfer"
+title: Atlas Edit Weekly Cycle Proposal - December 21, 2026 (1 of 3) - Grove AVAX Transfer
 summary: This Atlas edit proposal consents to the transfer of the full AVAX balance held in Grove's Avalanche ALM Proxy, or the proceeds of its sale, to Grove's SubProxy, beginning with the Grove Spell in the January 14, 2027 Executive Vote.
 discussion_link: https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-21/28622
 parameters:
