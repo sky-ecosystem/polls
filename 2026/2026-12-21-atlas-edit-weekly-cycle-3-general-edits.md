@@ -1,5 +1,5 @@
 ---
-title: "Atlas Edit Weekly Cycle Proposal - December 21, 2026 (3 of 3) - General Edits"
+title: Atlas Edit Weekly Cycle Proposal - December 21, 2026 (3 of 3) - General Edits
 summary: This Atlas edit proposal 1) revises the SubProxyMethods governance process, 2) removes Synome Documents and the Delegated Authority Update Process, 3) extends the audit-standards deadline for existing contracts to March 1, 2027, 4) adds three recognized audit firms, and 5) records and corrects operational parameters, grants, deployed contracts, roles, and governance documentation.
 discussion_link: https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-21/28622
 parameters:
