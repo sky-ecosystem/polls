@@ -6105,5 +6105,140 @@
       "start_date": "2026-12-14T16:00:00.000Z",
       "end_date": "2026-12-17T16:00:00.000Z"
     }
+  },
+  {
+    "path": "2026/2026-12-21-atlas-edit-weekly-cycle-1-grove-avax-transfer.md",
+    "metadata": {
+      "title": "Atlas Edit Weekly Cycle Proposal - December 21, 2026 (1 of 3) - Grove AVAX Transfer",
+      "summary": "This Atlas edit proposal consents to the transfer of the full AVAX balance held in Grove's Avalanche ALM Proxy, or the proceeds of its sale, to Grove's SubProxy, beginning with the Grove Spell in the January 14, 2027 Executive Vote.",
+      "discussion_link": "https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-21/28622",
+      "parameters": {
+        "input_format": {
+          "type": "single-choice",
+          "abstain": [
+            0
+          ],
+          "options": []
+        },
+        "victory_conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "plurality"
+              },
+              {
+                "type": "comparison",
+                "comparator": ">=",
+                "value": 480000000
+              }
+            ]
+          },
+          {
+            "type": "default",
+            "value": 2
+          }
+        ],
+        "result_display": "single-vote-breakdown"
+      },
+      "version": "v2.0.0",
+      "options": {
+        "0": "Abstain",
+        "1": "Yes",
+        "2": "No"
+      },
+      "start_date": "2026-12-21T16:00:00.000Z",
+      "end_date": "2026-12-24T16:00:00.000Z"
+    }
+  },
+  {
+    "path": "2026/2026-12-21-atlas-edit-weekly-cycle-2-foundation-grants-spark-settlement.md",
+    "metadata": {
+      "title": "Atlas Edit Weekly Cycle Proposal - December 21, 2026 (2 of 3) - Foundation Grants And Spark Settlement",
+      "summary": "This Atlas edit proposal 1) authorizes a January 2027 grant of 360,000 USDS to the Skybase Foundation, 2) authorizes a January 2027 grant of 800,000 USDS to the Grove Foundation, and 3) consents to a Spark SubProxy-to-ALM Proxy settlement transfer of at least 15,000,000 USDS in the January 14, 2027 Executive Vote, with the exact amount to be posted by Spark and confirmed by the Core Council Risk Advisor and Core GovOps.",
+      "discussion_link": "https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-21/28622",
+      "parameters": {
+        "input_format": {
+          "type": "single-choice",
+          "abstain": [
+            0
+          ],
+          "options": []
+        },
+        "victory_conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "plurality"
+              },
+              {
+                "type": "comparison",
+                "comparator": ">=",
+                "value": 480000000
+              }
+            ]
+          },
+          {
+            "type": "default",
+            "value": 2
+          }
+        ],
+        "result_display": "single-vote-breakdown"
+      },
+      "version": "v2.0.0",
+      "options": {
+        "0": "Abstain",
+        "1": "Yes",
+        "2": "No"
+      },
+      "start_date": "2026-12-21T16:00:00.000Z",
+      "end_date": "2026-12-24T16:00:00.000Z"
+    }
+  },
+  {
+    "path": "2026/2026-12-21-atlas-edit-weekly-cycle-3-general-edits.md",
+    "metadata": {
+      "title": "Atlas Edit Weekly Cycle Proposal - December 21, 2026 (3 of 3) - General Edits",
+      "summary": "This Atlas edit proposal 1) revises the SubProxyMethods governance process, 2) removes Synome Documents and the Delegated Authority Update Process, 3) extends the audit-standards deadline for existing contracts to March 1, 2027, 4) adds three recognized audit firms, and 5) records and corrects operational parameters, grants, deployed contracts, roles, and governance documentation.",
+      "discussion_link": "https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-21/28622",
+      "parameters": {
+        "input_format": {
+          "type": "single-choice",
+          "abstain": [
+            0
+          ],
+          "options": []
+        },
+        "victory_conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "plurality"
+              },
+              {
+                "type": "comparison",
+                "comparator": ">=",
+                "value": 480000000
+              }
+            ]
+          },
+          {
+            "type": "default",
+            "value": 2
+          }
+        ],
+        "result_display": "single-vote-breakdown"
+      },
+      "version": "v2.0.0",
+      "options": {
+        "0": "Abstain",
+        "1": "Yes",
+        "2": "No"
+      },
+      "start_date": "2026-12-21T16:00:00.000Z",
+      "end_date": "2026-12-24T16:00:00.000Z"
+    }
   }
 ]
