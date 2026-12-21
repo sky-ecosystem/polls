@@ -1,5 +1,5 @@
 ---
-title: "Atlas Edit Weekly Cycle Proposal - December 21, 2026 (2 of 3) - Foundation Grants And Spark Settlement"
+title: Atlas Edit Weekly Cycle Proposal - December 21, 2026 (2 of 3) - Foundation Grants And Spark Settlement
 summary: This Atlas edit proposal 1) authorizes a January 2027 grant of 360,000 USDS to the Skybase Foundation, 2) authorizes a January 2027 grant of 800,000 USDS to the Grove Foundation, and 3) consents to a Spark SubProxy-to-ALM Proxy settlement transfer of at least 15,000,000 USDS in the January 14, 2027 Executive Vote, with the exact amount to be posted by Spark and confirmed by the Core Council Risk Advisor and Core GovOps.
 discussion_link: https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-21/28622
 parameters:
