@@ -158,5 +158,8 @@
   "1662": ["medium-impact", "grove", "misc-governance", "misc-funding"],
   "1663": ["medium-impact", "risk-parameter", "spark", "grove", "obex", "skybase", "pattern", "osero", "weekly", "misc-governance", "misc-funding", "endgame"],
   "1664": ["high-impact", "risk-parameter", "grove", "keel", "skybase", "ccea1", "ozone", "amatsu", "weekly", "surplus", "technical", "misc-governance", "misc-funding", "endgame"],
-  "1665": ["high-impact", "risk-parameter"]
+  "1665": ["high-impact", "risk-parameter"],
+  "1666": ["low-impact", "grove", "weekly", "endgame"],
+  "1667": ["medium-impact", "spark", "grove", "skybase", "weekly", "misc-funding", "endgame"],
+  "1668": ["medium-impact", "risk-parameter", "spark", "grove", "skybase", "weekly", "technical", "misc-governance", "endgame"]
 }
