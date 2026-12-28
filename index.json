@@ -6240,5 +6240,140 @@
       "start_date": "2026-12-21T16:00:00.000Z",
       "end_date": "2026-12-24T16:00:00.000Z"
     }
+  },
+  {
+    "path": "2026/2026-12-28-atlas-edit-weekly-cycle-1-remove-triggering-requirement.md",
+    "metadata": {
+      "title": "Atlas Edit Weekly Cycle Proposal - December 28, 2026 (1 of 3) - Remove Triggering Requirement for Atlas Edit Weekly Cycle Proposals",
+      "summary": "This Atlas edit removes the requirement for an Aligned Delegate to trigger Atlas Edit Weekly Cycle Proposals.",
+      "discussion_link": "https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-28/28632",
+      "parameters": {
+        "input_format": {
+          "type": "single-choice",
+          "abstain": [
+            0
+          ],
+          "options": []
+        },
+        "victory_conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "plurality"
+              },
+              {
+                "type": "comparison",
+                "comparator": ">=",
+                "value": 480000000
+              }
+            ]
+          },
+          {
+            "type": "default",
+            "value": 2
+          }
+        ],
+        "result_display": "single-vote-breakdown"
+      },
+      "version": "v2.0.0",
+      "options": {
+        "0": "Abstain",
+        "1": "Yes",
+        "2": "No"
+      },
+      "start_date": "2026-12-28T16:00:00.000Z",
+      "end_date": "2026-12-31T16:00:00.000Z"
+    }
+  },
+  {
+    "path": "2026/2026-12-28-atlas-edit-weekly-cycle-2-return-subproxy-funds.md",
+    "metadata": {
+      "title": "Atlas Edit Weekly Cycle Proposal - December 28, 2026 (2 of 3) - Return SubProxy Funds Of Keel, Core Council Executor Agent 1, Amatsu And Ozone To The Surplus Buffer",
+      "summary": "This Atlas edit approves the return of SubProxy funds of Keel, Core Council Executor Agent 1, Amatsu, and Ozone to the Surplus Buffer.",
+      "discussion_link": "https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-28/28632",
+      "parameters": {
+        "input_format": {
+          "type": "single-choice",
+          "abstain": [
+            0
+          ],
+          "options": []
+        },
+        "victory_conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "plurality"
+              },
+              {
+                "type": "comparison",
+                "comparator": ">=",
+                "value": 480000000
+              }
+            ]
+          },
+          {
+            "type": "default",
+            "value": 2
+          }
+        ],
+        "result_display": "single-vote-breakdown"
+      },
+      "version": "v2.0.0",
+      "options": {
+        "0": "Abstain",
+        "1": "Yes",
+        "2": "No"
+      },
+      "start_date": "2026-12-28T16:00:00.000Z",
+      "end_date": "2026-12-31T16:00:00.000Z"
+    }
+  },
+  {
+    "path": "2026/2026-12-28-atlas-edit-weekly-cycle-3-treat-incentives-as-yield.md",
+    "metadata": {
+      "title": "Atlas Edit Weekly Cycle Proposal - December 28, 2026 (3 of 3) - Treat Incentives As Yield",
+      "summary": "This Atlas edit proposes to treat incentives earned on Prime Agent allocations as yield.",
+      "discussion_link": "https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-28/28632",
+      "parameters": {
+        "input_format": {
+          "type": "single-choice",
+          "abstain": [
+            0
+          ],
+          "options": []
+        },
+        "victory_conditions": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "type": "plurality"
+              },
+              {
+                "type": "comparison",
+                "comparator": ">=",
+                "value": 480000000
+              }
+            ]
+          },
+          {
+            "type": "default",
+            "value": 2
+          }
+        ],
+        "result_display": "single-vote-breakdown"
+      },
+      "version": "v2.0.0",
+      "options": {
+        "0": "Abstain",
+        "1": "Yes",
+        "2": "No"
+      },
+      "start_date": "2026-12-28T16:00:00.000Z",
+      "end_date": "2026-12-31T16:00:00.000Z"
+    }
   }
 ]
